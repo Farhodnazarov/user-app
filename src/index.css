@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+.myContainer {
+  @apply container mx-auto px-4 sm:px-6 md:px-10 lg:px-20;
+}
+
+.active {
+  @apply rounded-lg font-bold underline;
+}
+
+.myBg {
+  background-image: url("./notFound.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+}
