@@ -66,7 +66,9 @@ export default function Users() {
         Add New User
       </button>
       <div className="flex flex-wrap justify-center gap-5 px-10">
-        {loading && <h2 className="text-4xl font-bold">{t("loading")}...</h2>}
+        {!usersData.length && loading && (
+          <h2 className="text-4xl font-bold">{t("loading")}...</h2>
+        )}
         {!usersData.length && !loading && <h2>{t("nouser")} 😟</h2>}
         {usersData?.map((user) => (
           <div
